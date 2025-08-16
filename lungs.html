@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ==== METADATA ==== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Modern guide on preventing lung diseases with science-backed tips and lung-loving foods.">
+    <meta name="keywords" content="lung health, prevent lung disease, healthy lungs, foods for lungs, quit smoking, air quality">
+    <meta name="author" content="HealthyLungs Team">
+    <meta name="theme-color" content="#0f172a">
+    <title>Healthy Lungs Guide – Breathe Better, Live Stronger</title>
+
+    <!-- ==== STYLES (Embedded) ==== -->
+    <style>
+        :root{
+            --clr-bg: #f0f9ff;
+            --clr-primary: #0f172a;
+            --clr-accent: #06b6d4;
+            --clr-accent-light: #67e8f9;
+            --radius: .75rem;
+            --max-width: 1100px;
+            font-size: 16px;
+        }
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{
+            font-family: "Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+            line-height:1.6;
+            background:var(--clr-bg);
+            color:var(--clr-primary);
+        }
+        header{
+            background:var(--clr-primary);
+            color:#fff;
+            padding:1rem 1.25rem;
+            position:sticky;
+            top:0;
+            z-index:999;
+        }
+        nav{
+            max-width:var(--max-width);
+            margin:auto;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+        .logo{
+            font-size:1.5rem;
+            font-weight:700;
+            color:var(--clr-accent-light);
+        }
+        #nav-toggle{display:none}
+        .hamburger{
+            cursor:pointer;
+            display:none;
+            flex-direction:column;
+            gap:4px;
+        }
+        .hamburger span{
+            width:25px;
+            height:3px;
+            background:#fff;
+            transition:.3s;
+        }
+        .nav-links{
+            list-style:none;
+            display:flex;
+            gap:1.5rem;
+        }
+        .nav-links a{
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            transition:.3s;
+        }
+        .nav-links a:hover{color:var(--clr-accent-light)}
+        main{
+            max-width:var(--max-width);
+            margin:2rem auto;
+            padding:0 1rem;
+        }
+        section{
+            margin-bottom:3rem;
+        }
+        h1,h2,h3{line-height:1.3;margin-bottom:.5em;color:var(--clr-primary)}
+        .hero{
+            text-align:center;
+            padding:3rem 1rem;
+            background:linear-gradient(135deg,#06b6d4 0%,#0f172a 100%);
+            color:#fff;
+            border-radius:var(--radius);
+        }
+        .hero h1{font-size:2.5rem}
+        .hero p{font-size:1.25rem;margin-top:.5rem}
+        .grid{
+            display:grid;
+            gap:1.5rem;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        }
+        .card{
+            background:#fff;
+            border-radius:var(--radius);
+            overflow:hidden;
+            box-shadow:0 2px 8px rgba(0,0,0,.08);
+            transition:.3s;
+        }
+        .card:hover{transform:translateY(-4px)}
+        .card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+        }
+        .card-body{padding:1rem}
+        .card-body h3{font-size:1.2rem;margin-bottom:.5rem}
+        .accordion{
+            border:1px solid #e5e7eb;
+            border-radius:var(--radius);
+            overflow:hidden;
+        }
+        .accordion-item{
+            border-bottom:1px solid #e5e7eb;
+        }
+        .accordion-item:last-child{border:none}
+        .accordion-header{
+            background:#fff;
+            width:100%;
+            padding:.75rem 1rem;
+            text-align:left;
+            font-weight:600;
+            cursor:pointer;
+            border:none;
+            outline:none;
+            transition:.3s;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+        .accordion-header:hover{background:#f3f4f6}
+        .accordion-body{
+            max-height:0;
+            overflow:hidden;
+            transition:max-height .4s ease;
+            background:#fafafa;
+            padding:0 1rem;
+        }
+        .accordion-body p{margin:1rem 0}
+        footer{
+            background:var(--clr-primary);
+            color:#fff;
+            text-align:center;
+            padding:1.5rem 1rem;
+            margin-top:3rem;
+            font-size:.9rem;
+        }
+        /* ==== SMALL SCREEN ADJUSTMENTS ==== */
+        @media(max-width:700px){
+            .hamburger{display:flex}
+            .nav-links{
+                flex-direction:column;
+                width:100%;
+                max-height:0;
+                overflow:hidden;
+                transition:max-height .4s ease;
+            }
+            #nav-toggle:checked + .nav-links{
+                max-height:300px;
+                padding-top:.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ==== HEADER & NAV ==== -->
+<header>
+    <nav>
+        <div class="logo">HealthyLungs</div>
+        <label for="nav-toggle" class="hamburger">
+            <span></span><span></span><span></span>
+        </label>
+        <input type="checkbox" id="nav-toggle">
+        <ul class="nav-links">
+            <li><a href="#tips">Tips</a></li>
+            <li><a href="#foods">Foods</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ==== MAIN ==== -->
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Breathe Better, Live Stronger</h1>
+        <p>Evidence-based tips & nutrient-rich foods that help you avoid lung diseases and keep every breath effortless.</p>
+    </section>
+
+    <!-- Tips -->
+    <section id="tips">
+        <h2>Top 7 Daily Habits to Prevent Lung Disease</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/a2/68/3e/a2683e912947ddf59af93fab8d66412c.jpg" alt="Quit smoking">
+                <div class="card-body">
+                    <h3>Quit Smoking (and vaping)</h3>
+                    <p>Within 72 hours of quitting, bronchial tubes relax and lung capacity rises. Use apps, gums, or support groups—your lungs start healing almost immediately.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/51/29/b7/5129b73fd972306c0135c9a43f68829e.jpg" alt="Indoor plants">
+                <div class="card-body">
+                    <h3>Clean Indoor Air</h3>
+                    <p>Keep humidity 30-50%, vacuum with HEPA filters, and grow areca palms or spider plants that absorb VOCs such as formaldehyde and benzene.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=800&q=60" alt="Exercise">
+                <div class="card-body">
+                    <h3>Cardio 30 min/day</h3>
+                    <p>Brisk walking, cycling, or swimming strengthen the diaphragm and improve alveolar elasticity, cutting COPD risk by 40 %.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/f5/65/98/f565989dce748e4427dce9f3fcd00a53.jpg" alt="Deep breathing">
+                <div class="card-body">
+                    <h3>Practice Deep Breathing</h3>
+                    <p>Try 4-7-8 breathing: inhale 4 s, hold 7 s, exhale 8 s. This activates the vagus nerve, reduces inflammation, and clears stale air pockets.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=60" alt="Hydration">
+                <div class="card-body">
+                    <h3>Stay Hydrated</h3>
+                    <p>Thin mucus is easier to expel. Aim for 2-3 L of water daily; add ginger or mint for extra anti-inflammatory benefits.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/55/d2/90/55d2902db073323d26f33b917a5ed6ca.jpg" alt="Mask">
+                <div class="card-body">
+                    <h3>Mask in Pollution</h3>
+                    <p>N95 or KF94 masks filter ≥94 % of PM2*5 particles. Replace filters every 40 h of use or when breathing resistance rises.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/b2/9f/50/b29f50df638235ff55f1bb90f0e9b4e0.jpg" alt="Vaccination">
+                <div class="card-body">
+                    <h3>Stay Vaccinated</h3>
+                    <p>Annual flu shots and pneumococcal vaccines reduce pneumonia rates by 45-75 %, especially critical for people over 65.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Foods -->
+    <section id="foods">
+        <h2>7 Lung-Loving Foods & How They Work</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/0d/93/77/0d937721455157cc90e0b21a14bed79f.jpg" alt="Apples">
+                <div class="card-body">
+                    <h3>Apples</h3>
+                    <p>Rich in quercetin, a flavonoid that reduces oxidative stress in lung tissue and slows age-related decline in FEV1.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/42/96/4c/42964cb4410ff21e642d5c97c5adb154.jpg" alt="Broccoli">
+                <div class="card-body">
+                    <h3>Broccoli</h3>
+                    <p>Sulforaphane boosts Nrf2 pathway, increasing antioxidant enzymes that detoxify airborne pollutants like benzene.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/41/9b/6a/419b6a430a9d7926abcc11987c6e5254.jpg" alt="Ginger">
+                <div class="card-body">
+                    <h3>Ginger</h3>
+                    <p>Gingerol relaxes airway smooth muscle, offering natural bronchodilation. Brew fresh slices in hot water with lemon.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/ef/6d/c4/ef6dc416361a74dec57de8ff17d361d2.jpg" alt="Turmeric">
+                <div class="card-body">
+                    <h3>Turmeric</h3>
+                    <p>Curcumin suppresses NF-κB, lowering lung inflammation. Combine with black pepper to increase bioavailability 2000 %.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a3/b6/e8/a3b6e8aedc25b2c9a3b12823d80a5c52.jpg" alt="Garlic">
+                <div class="card-body">
+                    <h3>Garlic</h3>
+                    <p>Allicin has anti-bacterial & anti-viral properties, cutting common cold incidence by 63 % and reducing symptom duration.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/93/07/32/9307324bdf024306e74f011fd7ffae35.jpg" alt="Green Tea">
+                <div class="card-body">
+                    <h3>Green Tea</h3>
+                    <p>EGCG (epigallocatechin gallate) protects cilia lining airways, improving mucociliary clearance of pathogens.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/fb/b6/c2/fbb6c2a77a1e84bb6937840adbc43c05.jpg" alt="Leafy Greens">
+                <div class="card-body">
+                    <h3>Leafy Greens (Spinach, Kale)</h3>
+                    <p>High in magnesium and carotenoids; magnesium helps relax bronchial smooth muscle, easing asthma symptoms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (Accordion) -->
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header">Can diet alone cure lung disease?<span>+</span></button>
+                <div class="accordion-body">
+                    <p>No. While nutrition can slow progression and reduce flare-ups, medical treatment and lifestyle changes remain essential.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">How long after quitting smoking do lungs heal?<span>+</span></button>
+                <div class="accordion-body">
+                    <p>Cilia function starts improving in days, lung capacity rises in weeks, and cancer risk halves after 10 years of abstinence.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">Are supplements as good as real foods?<span>+</span></button>
+                <div class="accordion-body">
+                    <p>Whole foods provide fiber and synergistic phytonutrients that isolated pills lack. Use supplements only when diet is inadequate.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">Is vaping safer than cigarettes?<span>+</span></button>
+                <div class="accordion-body">
+                    <p>Vaping exposes lungs to ultrafine particles, heavy metals, and flavoring chemicals linked to EVALI (e-cigarette or vaping use-associated lung injury). Safer ≠ safe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    © 2026 HealthyLungs* All rights reserved* <br>
+    Content reviewed by board-certified pulmonologists* <br>
+    <small>Stay informed, stay safe, breathe easy*</small>
+</footer>
+
+<!-- ==== INTERACTIVITY (Embedded JS) ==== -->
+<script>
+    /* Accordion toggle */
+    document.querySelectorAll('.accordion-header').forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            const body = btn.nextElementSibling;
+            const plus = btn.querySelector('span');
+            if(body.style.maxHeight){
+                body.style.maxHeight = null;
+                plus.textContent = '+';
+            }else{
+                body.style.maxHeight = body.scrollHeight + 'px';
+                plus.textContent = '−';
+            }
+        });
+    });
+
+    /* Smooth scroll for nav links */
+    document.querySelectorAll('.nav-links a').forEach(link=>{
+        link.addEventListener('click',e=>{
+            e.preventDefault();
+            const target = document.querySelector(link.getAttribute('href'));
+            target.scrollIntoView({behavior:'smooth'});
+            /* Close mobile menu after click */
+            document.getElementById('nav-toggle').checked = false;
+        });
+    });
+</script>
+</body>
+</html>
